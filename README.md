@@ -8,6 +8,7 @@ python horarios.py 08:00 10:00 10:00 11:00
 python -m unittest -v
 ```
 Resultados esperados: Hay cruce / Sin cruce. En Windows también puedes usar py en lugar de python.
+Ejemplo en Windows: `py horarios.py 08:00 10:00 09:00 11:00` muestra "Hay cruce".
 
 ## Alcance
 Validación de intervalos horarios.
@@ -21,4 +22,4 @@ Validación de intervalos horarios.
 6. Desde main actualizado: `git switch main`, `git pull --ff-only`, `git tag -a v0.1.0 -m "Primera entrega del validador"`, `git push origin v0.1.0`. Actions vuelve a probar la etiqueta y publica el release con horarios.py. Verificar el archivo en Releases. Si falla, abrir el registro de Actions y revisar permisos de escritura de contenidos de la organización.
 
 ## Evidencias para la evaluación
-Registrar la URL pública, acceso Write de los tres integrantes, enlaces de los tres PR con autores y revisores distintos, commit de resolución y enlace del release v0.1.0. Estas evidencias corresponden a las cuentas reales del equipo.
+Registrar la URL pública, acceso Write de los tres integrantes, enlaces de los tres PR con autores y revisores distintos, commit de resolución y enlace del release v0.1.0. Estas evidencias corresponden a las cuentas reales del equipo. 
