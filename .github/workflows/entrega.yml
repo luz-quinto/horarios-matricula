@@ -1,0 +1,28 @@
+name: Validar y entregar
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+  entregar:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: pruebas
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$GITHUB_REF_NAME" horarios.py --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
