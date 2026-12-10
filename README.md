@@ -10,7 +10,7 @@ python -m unittest -v
 Resultados esperados: Hay cruce / Sin cruce. En Windows también puedes usar py en lugar de python.
 
 ## Alcance
-Detecta bloques idénticos.
+Detecta bloques idénticos y admite bloques separados.
 
 ## Práctica en equipo
 1. Con Git y GitHub CLI autenticado, abre esta carpeta, ejecuta `git init -b main`, `git add .`, `git commit -m "Agregar validador y pruebas"` y `gh repo create ORGANIZACION/horarios-matricula --public --source=. --remote=origin --push`. Sustituye ORGANIZACION por la organización real. En Settings → Collaborators and teams, invita a los tres usuarios con rol Write. Cada persona debe aceptar.
