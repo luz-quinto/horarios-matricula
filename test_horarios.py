@@ -3,6 +3,9 @@ from horarios import hay_cruce
 
 
 class HorariosTest(unittest.TestCase):
+    def test_identicos(self):
+        self.assertTrue(hay_cruce("08:00", "10:00", "08:00", "10:00"))
+
     def test_superposicion(self):
         self.assertTrue(hay_cruce("08:00", "10:00", "09:00", "11:00"))
 
